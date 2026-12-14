@@ -23,17 +23,17 @@ imei,subsystem,level,message
 300434066298280,waves,warn,"spectrum counter 1..77 steps by [1, 8] -- the buoy computed spectra we did not receive (missing message), not a sensor fault"
 300434066298280,waves,info,reporting interval 119-959 min (median 120)
 300434066298280,thermistor,ok,72 thermistor message(s) received
-300434066808240,iridium,ok,1081 unique messages downloaded
-300434066808240,iridium,warn,"MOMSN 184-1352: 88/1169 not in this download (297, 298, 299, 300, 301, 302, 303, 304, 305, 306) -- re-export, or those transmissions never landed"
-300434066808240,iridium,info,"message kinds: Gx540, Yx541"
-300434066808240,gnss,ok,"3235 unique valid fixes (1 retransmitted in a later message), lat 84.09255..86.64265, lon -167.69581..-145.34546"
+300434066808240,iridium,ok,1577 unique messages downloaded
+300434066808240,iridium,warn,"MOMSN 184-1868: 108/1685 not in this download (297, 298, 299, 300, 301, 302, 303, 304, 305, 306) -- re-export, or those transmissions never landed"
+300434066808240,iridium,info,"message kinds: Gx787, Yx790"
+300434066808240,gnss,ok,"4707 unique valid fixes (11 retransmitted in a later message), lat 84.09255..86.64265, lon -167.69581..-135.63870"
 300434066808240,gnss,info,fixes-since-boot counter 1..255
-300434066808240,gnss,ok,"net displacement 243621 m over 72 days, 21:30:00, path length 928179 m"
-300434066808240,gnss,info,median speed over ground 0.13 m/s (0.2 kn)
-300434066808240,waves,ok,"541 spectra, all 55 bins populated and non-degenerate"
-300434066808240,waves,ok,"Hs(raw) 0.0037..0.0150 m (median 0.0046), Tz 13.5..21.0 s"
-300434066808240,waves,warn,"spectrum counter 7..591 steps by [-1, 1, 2, 6, 38] -- the buoy computed spectra we did not receive (missing message), not a sensor fault"
-300434066808240,waves,info,reporting interval 1-6840 min (median 180)
+300434066808240,gnss,ok,"net displacement 319440 m over 105 days, 0:30:00, path length 1162430 m"
+300434066808240,gnss,info,median speed over ground 0.11 m/s (0.2 kn)
+300434066808240,waves,ok,"790 spectra, all 55 bins populated and non-degenerate"
+300434066808240,waves,ok,"Hs(raw) 0.0034..0.0150 m (median 0.0046), Tz 13.5..21.0 s"
+300434066808240,waves,warn,"spectrum counter 7..850 steps by [-3, -1, 1, 2, 4, 6, 11, 38] -- the buoy computed spectra we did not receive (missing message), not a sensor fault"
+300434066808240,waves,info,reporting interval 0-6840 min (median 180)
 300434066808240,thermistor,info,no thermistor messages (T/U/V/W/A) -- consistent with no thermal string fitted; nothing to check
 300434067469010,iridium,ok,5 unique messages downloaded
 300434067469010,iridium,ok,"MOMSN 195-199, no gaps"
@@ -137,15 +137,15 @@ imei,subsystem,level,message
 301434060746440,waves,warn,"spectrum counter 58..1110 steps by [1, 2, 7] -- the buoy computed spectra we did not receive (missing message), not a sensor fault"
 301434060746440,waves,info,reporting interval 0-841 min (median 120)
 301434060746440,thermistor,info,no thermistor messages (T/U/V/W/A) -- consistent with no thermal string fitted; nothing to check
-301434061137640,iridium,ok,2612 unique messages downloaded
-301434061137640,iridium,warn,"MOMSN 11472-14258: 175/2787 not in this download (12152, 12153, 12154, 12155, 12156, 12157, 12158, 12159, 12160, 12161) -- re-export, or those transmissions never landed"
-301434061137640,iridium,info,"message kinds: Gx659, Ux976, Yx977"
-301434061137640,gnss,ok,"3804 unique valid fixes, lat 83.33616..87.45545, lon 56.67420..73.98213"
+301434061137640,iridium,ok,3567 unique messages downloaded
+301434061137640,iridium,warn,"MOMSN 11472-15253: 215/3782 not in this download (12152, 12153, 12154, 12155, 12156, 12157, 12158, 12159, 12160, 12161) -- re-export, or those transmissions never landed"
+301434061137640,iridium,info,"message kinds: Gx892, Ux1330, Yx1345"
+301434061137640,gnss,ok,"5175 unique valid fixes, lat 83.33616..87.45545, lon 41.87716..73.98213"
 301434061137640,gnss,info,fixes-since-boot counter 1..255
-301434061137640,gnss,ok,"net displacement 324196 m over 86 days, 21:30:01, path length 1470402 m"
-301434061137640,gnss,info,median speed over ground 0.18 m/s (0.4 kn)
-301434061137640,waves,ok,"977 spectra, all 55 bins populated and non-degenerate"
+301434061137640,gnss,ok,"net displacement 233103 m over 119 days, 0:29:48, path length 1874945 m"
+301434061137640,gnss,info,median speed over ground 0.17 m/s (0.3 kn)
+301434061137640,waves,ok,"1345 spectra, all 55 bins populated and non-degenerate"
 301434061137640,waves,ok,"Hs(raw) 0.0055..0.3354 m (median 0.0101), Tz 12.9..21.2 s"
-301434061137640,waves,warn,"spectrum counter 112..12 steps by [-187, -94, -80, -54, -48, -47, -44, -43, -40, -26, -23, -20, -19, -17, -16, -14, -13, -12, -11, -10, -9, -6, -4, -1, 0, 1, 2, 8] -- the buoy computed spectra we did not receive (missing message), not a sensor fault"
-301434061137640,waves,info,reporting interval 90-6840 min (median 120)
-301434061137640,thermistor,ok,976 thermistor message(s) received
+301434061137640,waves,warn,"spectrum counter 112..37 steps by [-187, -94, -80, -56, -54, -48, -47, -44, -43, -40, -33, -32, -26, -23, -21, -20, -19, -17, -16, -14, -13, -12, -11, -10, -9, -8, -6, -5, -4, -3, -2, -1, 0, 1, 2, 8] -- the buoy computed spectra we did not receive (missing message), not a sensor fault"
+301434061137640,waves,info,reporting interval 80-6840 min (median 120)
+301434061137640,thermistor,ok,1330 thermistor message(s) received
